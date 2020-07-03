@@ -63,9 +63,9 @@ Added more dense layers to the existing code.
 
 ![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Task3_Output2.JPG)
 
-# **Observation: Accuracy increases by scaling the data.**
+**# Observation: Accuracy increases by scaling the data.**
 
-# **Performance of Neural Networks can be improves by adding dense layers and also by scaling the data.**
+**# Performance of Neural Networks can be improves by adding dense layers and also by scaling the data.**
 
 
 
