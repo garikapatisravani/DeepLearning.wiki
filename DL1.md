@@ -65,7 +65,7 @@ Added more dense layers to the existing code.
 
 **# Observation: Accuracy increases by scaling the data.**
 
-**# Performance of Neural Networks can be improves by adding dense layers and also by scaling the data.**
+**# Performance of Neural Networks can be improved by adding dense layers and also by scaling the data.**
 
 
 
