@@ -20,13 +20,13 @@ Added more dense layers to the existing code.
 
 ![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Task1_Source.JPG)
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Evaluating%20the%20model.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Evaluating%20the%20model.JPG)
 
 **# Output:**
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Task1_Output1.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Task1_Output1.JPG)
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Task1_Output2.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Task1_Output2.JPG)
 
 **# Observation : Accuracy increases by adding dense layers **
 
@@ -35,15 +35,15 @@ Added more dense layers to the existing code.
 
 **# Source Code:**
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Task2_Source.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Task2_Source.JPG)
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Evaluating%20the%20model.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Evaluating%20the%20model.JPG)
 
 **# Output:**
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Task2_Output1.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Task2_Output1.JPG)
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Task2_Output2.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Task2_Output2.JPG)
 
 **# 3.Normalize the data before feeding the data to the model and check how the normalization change your accuracy (code given below).**
 
@@ -53,15 +53,15 @@ Added more dense layers to the existing code.
 
 **# Source Code:**
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Task3_Source.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Task3_Source.JPG)
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Evaluating%20the%20model.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Evaluating%20the%20model.JPG)
 
 **# Output:**
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Task3_Output1.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Task3_Output1.JPG)
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Task3_Output2.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Task3_Output2.JPG)
 
 **# Observation: Accuracy increases by scaling the data.**
 
