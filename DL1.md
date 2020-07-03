@@ -14,11 +14,11 @@
 
 Importing the necessary libraries like keras for neural networking.
 
-![](https://github.com/garikapatisravani/DeepLearning/tree/master/DL1/screenshots/libraries.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/libraries.JPG)
 
 Added more dense layers to the existing code.
 
-![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Task1_Source.JPG)
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL1/screenshots/Task1_Source.JPG)
 
 ![](https://github.com/garikapatisravani/DeepLearning/blob/master/screenshots/Evaluating%20the%20model.JPG)
 
