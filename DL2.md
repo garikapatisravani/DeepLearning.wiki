@@ -4,7 +4,13 @@
 
 **# Video: https://youtu.be/SEB0XRPU3iw**
 
-**# 1.Using the history object in the source code, plot the loss and accuracy for both training data and validation data. **
+**# Observation:**
+
+1.Accuracy decreases if we dont scale the data.
+
+2.Accuracy depends on the number of hidden layers and the activation function used.
+
+**# 1.Using the history object in the source code, plot the loss and accuracy for both training data and validation data.**
 
 **# 2.Plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image in the test data**
 
