@@ -18,6 +18,8 @@
 
 **# to be able to get the code run**
 
+Three mistakes are the input dimension, number of neurons in the output layer and the activation function
+
 **# Source Code:**
 
 ![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task1_Source1.JPG)
