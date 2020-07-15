@@ -19,14 +19,39 @@
 
 **# Source Code:**
 
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task1_Source1.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task1_Source2.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task1_Source3.JPG)
+
 **# Output:**
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task1_Output1.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task1_Output2.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task1_Output3.JPG)
 
 **# 2.Add embedding layer to the model, did you experience any improvement?**
 
 **# Source Code:**
 
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task2_Source1.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task2_Source2.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task2_Source3.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task2_Source4.JPG)
+
 **# Output:**
 
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task2_Output1.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task2_Output2.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task2_Output3.JPG)
 
 **# 3.Apply the code on 20_newsgroup data set we worked in the previous classes**
 
@@ -36,7 +61,19 @@
 
 **# Source Code:**
 
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task3_Source1.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task3_Source2.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task3_Source3.JPG)
+
 **# Output:**
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task3_Output1.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task3_Output2.JPG)
+
+![](https://github.com/garikapatisravani/DeepLearning/blob/master/DL3/screenshots/Task3_Output3.JPG)
 
 
 
