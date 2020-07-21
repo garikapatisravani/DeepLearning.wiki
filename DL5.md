@@ -6,9 +6,7 @@
 
 **# Video link: https://youtu.be/RN480LQBQQ8**
 
-**# 1.Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the **
-
-**# world, and that's a great thing.@realDonaldTrump”)**
+**# 1.Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)**
 
 **# Source Code:**
 
